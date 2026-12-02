@@ -1,0 +1,46 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/instructions" android:padding="12dp"
+            android:background="#FFF3E0" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Month" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/spMonth" android:layout_width="match_parent"
+            android:layout_height="48dp" android:entries="@array/months" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Electricity units (kWh)" android:layout_marginTop="12dp" />
+        <EditText android:id="@+id/etUnits" android:layout_width="match_parent"
+            android:layout_height="48dp" android:inputType="number"
+            android:maxLength="4" android:hint="1 - 1000" />
+
+        <TextView android:id="@+id/tvRebate" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Rebate: 0%"
+            android:layout_marginTop="12dp" />
+        <SeekBar android:id="@+id/sbRebate" android:layout_width="match_parent"
+            android:layout_height="48dp" android:max="5" />
+
+        <Button android:id="@+id/btnCalculate" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Calculate" />
+
+        <TextView android:id="@+id/tvResult" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:padding="12dp"
+            android:textSize="18sp" android:textStyle="bold"
+            android:text="Total charges: -\nFinal cost: -" />
+
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Save" android:enabled="false" />
+        <Button android:id="@+id/btnHistory" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="View History" />
+        <Button android:id="@+id/btnAbout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="About" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="20dp">
+
+        <ImageView android:layout_width="140dp" android:layout_height="160dp"
+            android:src="@drawable/student_photo" android:scaleType="centerCrop"
+            android:contentDescription="Student photo" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="20sp" android:textStyle="bold"
+            android:paddingTop="12dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Estimates your monthly electricity bill and keeps a record of it."
+            android:gravity="center" android:paddingTop="4dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/student_info" android:paddingTop="16dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/full_help" android:paddingTop="16dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/website" android:autoLink="web" android:paddingTop="16dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/copyright" android:paddingTop="16dp" />
+    </LinearLayout>
+</ScrollView>

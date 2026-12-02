@@ -1,0 +1,18 @@
+<resources>
+<string name="app_name">ElectricityBill</string>
+<string name="history">Bill History</string>
+<string name="detail">Bill Details</string>
+<string name="about">About</string>
+<string name="instructions">1. Select the month.\n2. Enter units used (1 to 1000 kWh).\n3. Slide to choose a rebate (0% to 5%).\n4. Tap Calculate, then Save.</string>
+<string name="full_help">CALCULATE\nSelect a month, enter units (1 to 1000 kWh), choose a rebate, tap Calculate, then tap Save.\n\nVIEW\nTap View History, then tap a record to see its details.\n\nEDIT\nOn the details page, tap Edit, change the values, tap Calculate, then Update.\n\nDELETE\nOn the details page, tap Delete and confirm.</string>
+<string name="student_info">Name: Ezekiel Wilson Salbishte @ Sylvester\nStudent ID: 2025644066\nCourse: ICT602 - Mobile Technology and Development</string>
+<string name="copyright">© 2026 Ezekiel Wilson Salbishte @ Sylvester. All rights reserved.</string>
+<string name="website">https://github.com/ezklll/ElectricityBill</string>
+<string-array name="months">
+    <item>Select month</item>
+    <item>January</item><item>February</item><item>March</item>
+    <item>April</item><item>May</item><item>June</item>
+    <item>July</item><item>August</item><item>September</item>
+    <item>October</item><item>November</item><item>December</item>
+</string-array>
+</resources>
